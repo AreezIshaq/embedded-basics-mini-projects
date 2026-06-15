@@ -24,4 +24,6 @@ delay(1000);
     delay(1000);
     digitalWrite(LED4,0);digitalWrite(LED4,0);digitalWrite(LED4,0);
     digitalWrite(LED4,1);delay(300);digitalWrite(LED4,0);delay(1000);  
-}
+}# 📄 [Click here to view the full Project Report PDF](./LED%20chaser.pdf)
+
+---
